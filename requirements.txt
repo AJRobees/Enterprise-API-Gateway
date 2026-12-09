@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+httpx
+cachetools
+python-dotenv
+PyJWT
+pwdlib[argon2]
+pydantic
+pytest

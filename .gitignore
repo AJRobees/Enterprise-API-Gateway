@@ -49,6 +49,8 @@ Thumbs.db
 
 data/*.db
 data/*.db-*
+*/data/*.db
+*/data/*.db-*
 
 # ==========================================
 # Testing and Coverage
